@@ -1,0 +1,12 @@
+{
+  "name": "proyecto-calculo",
+  "version": "1.0.0",
+  "description": "Integral calculus visualization and solving engine",
+  "main": "src/calculus.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["math", "calculus", "integral"],
+  "author": "",
+  "license": "ISC"
+}
